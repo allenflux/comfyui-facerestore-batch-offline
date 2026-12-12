@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-facerestore-batch-offline"
+description = "Offline-ready, memory-guarded ComfyUI custom node pack (comfyui-facerestore-batch) with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.2"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-facerestore-batch-offline"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "comfyui-facerestore-batch (Offline)"
+Icon = ""
